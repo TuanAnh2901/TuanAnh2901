@@ -50,6 +50,13 @@
   ],
   "events": [
     {
+      "kind": "achievement",
+      "subject": "gate-opener",
+      "from": "1",
+      "to": "2",
+      "at": "2026-11-29T23:53:59.554Z"
+    },
+    {
       "kind": "stat",
       "subject": "INT",
       "from": "B",
@@ -100,8 +107,8 @@
     },
     {
       "id": "gate-opener",
-      "tier": 1,
-      "value": 19
+      "tier": 2,
+      "value": 20
     },
     {
       "id": "raider",
@@ -151,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 73
+      "value": 74
     },
     {
       "id": "daily-grinder",
@@ -471,5 +478,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-11-29T17:35:46.984Z"
+  "syncedAt": "2026-11-29T23:53:59.554Z"
 }
