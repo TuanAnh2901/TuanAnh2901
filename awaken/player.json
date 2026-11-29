@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 75
+      "value": 73
     },
     {
       "id": "daily-grinder",
@@ -466,5 +466,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-11-28T23:31:34.036Z"
+  "syncedAt": "2026-11-29T06:52:57.210Z"
 }
