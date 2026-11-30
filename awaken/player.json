@@ -2,7 +2,7 @@
   "login": "TuanAnh2901",
   "level": 8,
   "overall": "S",
-  "overallPercentile": 0.9467897405235634,
+  "overallPercentile": 0.946895232499496,
   "layout": "default",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 144,
+      "value": 146,
       "rank": "B",
-      "percentile": 0.755680229341901
+      "percentile": 0.7584405592016783
     },
     {
       "code": "AGI",
@@ -83,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 144
+      "value": 146
     },
     {
       "id": "unbroken",
@@ -93,7 +93,7 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 14
+      "value": 13
     },
     {
       "id": "early-bird",
@@ -158,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 74
+      "value": 75
     },
     {
       "id": "daily-grinder",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 29
+      "value": 31
     },
     {
       "id": "boss-slayer",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -462,7 +467,7 @@
     "perfectDays": 2,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 29,
+    "questsDone": 31,
     "bosses": [
       "2026-11-02",
       "2026-10-19"
@@ -478,5 +483,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-11-30T07:38:11.369Z"
+  "syncedAt": "2026-11-30T22:15:42.666Z"
 }
