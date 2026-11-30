@@ -107,8 +107,8 @@
     },
     {
       "id": "gate-opener",
-      "tier": 2,
-      "value": 20
+      "tier": 1,
+      "value": 19
     },
     {
       "id": "raider",
@@ -478,5 +478,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-11-29T23:53:59.554Z"
+  "syncedAt": "2026-11-30T07:38:11.369Z"
 }
