@@ -2,7 +2,7 @@
   "login": "TuanAnh2901",
   "level": 8,
   "overall": "S",
-  "overallPercentile": 0.946895232499496,
+  "overallPercentile": 0.9469474481779696,
   "layout": "default",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 146,
+      "value": 147,
       "rank": "B",
-      "percentile": 0.7584405592016783
+      "percentile": 0.7598005565626245
     },
     {
       "code": "AGI",
@@ -68,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 146
+      "value": 147
     },
     {
       "id": "unbroken",
@@ -88,7 +88,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 40
+      "value": 39
     },
     {
       "id": "gate-opener",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 75
+      "value": 76
     },
     {
       "id": "daily-grinder",
@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 33
+      "value": 34
     },
     {
       "id": "boss-slayer",
@@ -168,7 +168,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 6
+      "value": 7
     },
     {
       "id": "collector",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-11",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-10",
         "cleared": 0,
@@ -472,22 +477,17 @@
         "date": "2026-10-12",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-11",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 2,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 33,
+    "questsDone": 34,
     "bosses": [
       "2026-11-02",
       "2026-10-19"
     ],
-    "escapes": 6,
+    "escapes": 7,
     "kinds": [
       "contribute",
       "star",
@@ -498,5 +498,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-11T05:40:21.398Z"
+  "syncedAt": "2026-12-11T23:09:56.629Z"
 }
