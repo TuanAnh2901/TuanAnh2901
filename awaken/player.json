@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 35
+      "value": 36
     },
     {
       "id": "boss-slayer",
@@ -168,7 +168,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 7
+      "value": 8
     },
     {
       "id": "collector",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-23",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-22",
         "cleared": 0,
@@ -472,22 +477,17 @@
         "date": "2026-10-24",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-23",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 2,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 35,
+    "questsDone": 36,
     "bosses": [
       "2026-11-02",
       "2026-10-19"
     ],
-    "escapes": 7,
+    "escapes": 8,
     "kinds": [
       "contribute",
       "star",
@@ -498,5 +498,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-23T13:28:59.485Z"
+  "syncedAt": "2026-12-23T20:30:33.147Z"
 }
