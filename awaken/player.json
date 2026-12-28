@@ -78,12 +78,12 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 14
+      "value": 15
     },
     {
       "id": "early-bird",
-      "tier": 1,
-      "value": 16
+      "tier": 0,
+      "value": 11
     },
     {
       "id": "weekend-warrior",
@@ -498,5 +498,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-28T00:50:26.862Z"
+  "syncedAt": "2026-12-28T11:04:47.240Z"
 }
